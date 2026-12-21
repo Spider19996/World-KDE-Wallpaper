@@ -1,3 +1,3 @@
 .pragma library
-// Written by install.sh from metadata.json
-var version = "1.0.0";
+// Written by the packaging script from metadata.json
+var version = "1.1.0";
