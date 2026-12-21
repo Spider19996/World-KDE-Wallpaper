@@ -23,6 +23,7 @@ ColumnLayout {
     property alias cfg_BatteryFps: batteryFpsBox.value
     property alias cfg_PauseWhenLocked: lockedBox.checked
     property alias cfg_PauseWhenCovered: coveredBox.checked
+    property alias cfg_PauseWhenRecording: recordingBox.checked
 
     // Set by Plasma's wallpaper settings page
     property var configDialog
@@ -243,6 +244,10 @@ ColumnLayout {
                 id: coveredBox
                 text: i18nd("plasma_wallpaper_de.robin.world", "a maximized or fullscreen window covers the desktop")
             }
+            QQC2.CheckBox {
+                id: recordingBox
+                text: i18nd("plasma_wallpaper_de.robin.world", "Spectacle is recording the screen (the picture freezes)")
+            }
             QQC2.Label {
                 text: i18nd("plasma_wallpaper_de.robin.world", "Pausing keeps the picture as it is and costs no power. Drawing continues where it stopped.")
                 font: Kirigami.Theme.smallFont
@@ -272,6 +277,7 @@ ColumnLayout {
             page.cfg_BatteryFps = 15;
             page.cfg_PauseWhenLocked = true;
             page.cfg_PauseWhenCovered = true;
+            page.cfg_PauseWhenRecording = true;
         }
         QQC2.ToolTip.text: i18nd("plasma_wallpaper_de.robin.world", "Your own themes are kept")
         QQC2.ToolTip.visible: hovered

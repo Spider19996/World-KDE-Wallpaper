@@ -18,6 +18,7 @@ WallpaperItem {
     readonly property bool paused: (config.BatteryMode === "pause" && onBattery)
                                    || (config.PauseWhenLocked && locked)
                                    || (config.PauseWhenCovered && covered)
+                                   || (config.PauseWhenRecording && recording)
 
     // Frame limit: the chosen one (0 = screen refresh rate), lower on battery if asked for
     readonly property int frameLimit: {
@@ -201,6 +202,14 @@ WallpaperItem {
         case "data": return i18nd(d, "Aircraft: %1 sent an answer that cannot be read.", e.service);
         default: return i18nd(d, "Aircraft: %1 answered with error %2.", e.service, e.status);
         }
+    }
+
+    // Spectacle records the screen: the desktop would only slow the recording down, so the picture stays as it is
+    readonly property bool recording: recordingLoader.item ? recordingLoader.item.recording : false
+    Loader {
+        id: recordingLoader
+        active: root.config.PauseWhenRecording
+        source: "RecordingDetector.qml"
     }
 
     Loader {

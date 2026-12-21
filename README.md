@@ -38,7 +38,7 @@ fly along arcs between cities, the nodes pulse on arrival, and packets can blow 
 - **OLED friendly:** pure black backgrounds are a theme value, and a global setting shifts the picture a few pixels
   now and then to protect against burn-in.
 - **Power aware:** limit the frame rate or pause on battery, while the screen is locked, or while a maximized or
-  fullscreen window covers the desktop. Frame rate up to the refresh rate of the screen, resolution scale, and an
+  fullscreen window covers the desktop, or while Spectacle records the screen (the picture freezes). Frame rate up to the refresh rate of the screen, resolution scale, and an
   overlay with frame rate and resource use.
 - **Translations:** German, Spanish, French, Italian, Japanese, Brazilian Portuguese, Russian and Simplified Chinese, more as `po/<language>.po`.
 

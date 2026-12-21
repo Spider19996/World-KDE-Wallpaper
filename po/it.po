@@ -711,3 +711,6 @@ msgstr "impostato qui"
 
 msgid "the screen is locked"
 msgstr "lo schermo è bloccato"
+
+msgid "Spectacle is recording the screen (the picture freezes)"
+msgstr "Spectacle sta registrando lo schermo (l'immagine si blocca)"

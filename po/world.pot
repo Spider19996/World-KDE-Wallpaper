@@ -719,3 +719,6 @@ msgstr ""
 
 msgid "the screen is locked"
 msgstr ""
+
+msgid "Spectacle is recording the screen (the picture freezes)"
+msgstr ""

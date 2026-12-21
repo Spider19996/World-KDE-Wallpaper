@@ -713,3 +713,6 @@ msgstr "défini ici"
 
 msgid "the screen is locked"
 msgstr "l’écran est verrouillé"
+
+msgid "Spectacle is recording the screen (the picture freezes)"
+msgstr "Spectacle enregistre l'écran (l'image se fige)"

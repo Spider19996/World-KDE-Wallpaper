@@ -707,3 +707,6 @@ msgstr "ここで設定"
 
 msgid "the screen is locked"
 msgstr "画面がロックされている"
+
+msgid "Spectacle is recording the screen (the picture freezes)"
+msgstr "Spectacle が画面を録画している（映像は静止します）"

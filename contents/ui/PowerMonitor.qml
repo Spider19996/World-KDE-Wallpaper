@@ -10,6 +10,9 @@ Item {
     property bool onBattery: false
     property bool screenLocked: false
 
+    // On the lock screen itself the wallpaper is what the user sees, so there it never counts as locked
+    readonly property bool onLockScreen: String(Qt.application.arguments[0]).endsWith("kscreenlocker_greet")
+
     P5Support.DataSource {
         engine: "powermanagement"
         connectedSources: ["AC Adapter", "Battery"]
@@ -24,7 +27,7 @@ Item {
     P5Support.DataSource {
         engine: "executable"
         interval: 3000
-        connectedSources: root.watchLock ? ["busctl --user call org.freedesktop.ScreenSaver /ScreenSaver org.freedesktop.ScreenSaver GetActive"] : []
+        connectedSources: root.watchLock && !root.onLockScreen ? ["busctl --user call org.freedesktop.ScreenSaver /ScreenSaver org.freedesktop.ScreenSaver GetActive"] : []
         onNewData: function (source, d) { root.screenLocked = String(d["stdout"] || "").indexOf("true") >= 0; }
     }
     onWatchLockChanged: if (!watchLock) screenLocked = false

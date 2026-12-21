@@ -755,3 +755,6 @@ msgstr "hier gesetzt"
 
 msgid "the screen is locked"
 msgstr "der Bildschirm gesperrt ist"
+
+msgid "Spectacle is recording the screen (the picture freezes)"
+msgstr "Spectacle den Bildschirm aufnimmt (das Bild friert ein)"

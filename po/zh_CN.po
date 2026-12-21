@@ -697,3 +697,6 @@ msgstr "在此设置"
 
 msgid "the screen is locked"
 msgstr "屏幕已锁定"
+
+msgid "Spectacle is recording the screen (the picture freezes)"
+msgstr "Spectacle 正在录制屏幕（画面会冻结）"

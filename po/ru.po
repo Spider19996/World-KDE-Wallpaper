@@ -708,3 +708,6 @@ msgstr "задано здесь"
 
 msgid "the screen is locked"
 msgstr "экран заблокирован"
+
+msgid "Spectacle is recording the screen (the picture freezes)"
+msgstr "Spectacle записывает экран (изображение замирает)"

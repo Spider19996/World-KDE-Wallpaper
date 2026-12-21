@@ -17,5 +17,6 @@
     <entry name="BatteryFps" type="Int"><default>15</default></entry>
     <entry name="PauseWhenLocked" type="Bool"><default>true</default></entry>
     <entry name="PauseWhenCovered" type="Bool"><default>true</default></entry>
+    <entry name="PauseWhenRecording" type="Bool"><default>true</default></entry>
   </group>
 </kcfg>

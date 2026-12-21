@@ -709,3 +709,6 @@ msgstr "definido aquí"
 
 msgid "the screen is locked"
 msgstr "la pantalla está bloqueada"
+
+msgid "Spectacle is recording the screen (the picture freezes)"
+msgstr "Spectacle está grabando la pantalla (la imagen se congela)"
